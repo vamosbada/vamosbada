@@ -11,15 +11,6 @@
 - Looking for a bigger arena — I want to see where my ceiling really is.
 - "Alguien me dijo que cuando hablas español, te ves más feliz." 😊
 
-## 🛠️ Tech Stack
-
-<a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=Python&logoColor=white"></a>
-<a href="https://pytorch.org/"><img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=PyTorch&logoColor=white"></a>
-<a href="https://fastapi.tiangolo.com/"><img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=FastAPI&logoColor=white"></a>
-<a href="https://www.postgresql.org/"><img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=PostgreSQL&logoColor=white"></a>
-<a href="https://www.docker.com/"><img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=Docker&logoColor=white"></a>
-<a href="https://sentry.io/"><img src="https://img.shields.io/badge/Sentry-362D59?style=for-the-badge&logo=sentry&logoColor=white"></a>
-
 ## 🚀 Projects
 
 | Project | When | Description |
@@ -28,6 +19,15 @@
 | [**project&#8209;puente**](https://github.com/vamosbada/project-puente) | 2025.05~12 | First-author paper (written in my 2nd year) on Spanish-English code-switching sentiment analysis — data relabeling beat every model change tried · KSC 2025 Honorable Mention&nbsp;🏆 |
 | [**patron**](https://github.com/vamosbada/patron) | 2025.07~12 | Chart pattern similarity search — ResNet18 + Triplet Loss + FAISS over ~50k patterns, served via FastAPI 📈 |
 | [**Zerothon**](https://github.com/vamosbada/TIL/tree/main/Projects/Zerothon-2025) | 2025.03 | AI-assisted team dashboard for a campus hackathon — led a team of five, built in four days · 2nd Place / Excellence Award 🥈 |
+
+## 🛠️ Tech Stack
+
+<a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=Python&logoColor=white"></a>
+<a href="https://pytorch.org/"><img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=PyTorch&logoColor=white"></a>
+<a href="https://fastapi.tiangolo.com/"><img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=FastAPI&logoColor=white"></a>
+<a href="https://www.postgresql.org/"><img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=PostgreSQL&logoColor=white"></a>
+<a href="https://www.docker.com/"><img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=Docker&logoColor=white"></a>
+<a href="https://sentry.io/"><img src="https://img.shields.io/badge/Sentry-362D59?style=for-the-badge&logo=sentry&logoColor=white"></a>
 
 ## 📫 Contact
 
