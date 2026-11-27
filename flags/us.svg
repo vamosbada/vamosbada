@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="42" height="28" viewBox="0 0 21 14" role="img" aria-label="US flag">
+  <title>US flag</title>
+  <defs><clipPath id="c"><rect width="21" height="14" rx="2.2"/></clipPath></defs>
+  <g clip-path="url(#c)">
+    <rect width="21" height="14" fill="#B22234"/><rect y="1.077" width="21" height="1.077" fill="#fff"/><rect y="3.231" width="21" height="1.077" fill="#fff"/><rect y="5.385" width="21" height="1.077" fill="#fff"/><rect y="7.538" width="21" height="1.077" fill="#fff"/><rect y="9.692" width="21" height="1.077" fill="#fff"/><rect y="11.846" width="21" height="1.077" fill="#fff"/><rect width="8.4" height="7.538" fill="#3C3B6E"/><circle cx="1.40" cy="1.25" r="0.42" fill="#fff"/><circle cx="3.27" cy="1.25" r="0.42" fill="#fff"/><circle cx="5.14" cy="1.25" r="0.42" fill="#fff"/><circle cx="7.01" cy="1.25" r="0.42" fill="#fff"/><circle cx="1.40" cy="2.93" r="0.42" fill="#fff"/><circle cx="3.27" cy="2.93" r="0.42" fill="#fff"/><circle cx="5.14" cy="2.93" r="0.42" fill="#fff"/><circle cx="7.01" cy="2.93" r="0.42" fill="#fff"/><circle cx="1.40" cy="4.61" r="0.42" fill="#fff"/><circle cx="3.27" cy="4.61" r="0.42" fill="#fff"/><circle cx="5.14" cy="4.61" r="0.42" fill="#fff"/><circle cx="7.01" cy="4.61" r="0.42" fill="#fff"/><circle cx="1.40" cy="6.29" r="0.42" fill="#fff"/><circle cx="3.27" cy="6.29" r="0.42" fill="#fff"/><circle cx="5.14" cy="6.29" r="0.42" fill="#fff"/><circle cx="7.01" cy="6.29" r="0.42" fill="#fff"/>
+  </g>
+  <rect x="0.3" y="0.3" width="20.4" height="13.4" rx="2" fill="none" stroke="#8b949e" stroke-opacity=".55" stroke-width="0.6"/>
+</svg>

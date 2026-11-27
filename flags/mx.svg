@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="42" height="28" viewBox="0 0 21 14" role="img" aria-label="Mexican flag">
+  <title>Mexican flag</title>
+  <defs><clipPath id="c"><rect width="21" height="14" rx="2.2"/></clipPath></defs>
+  <g clip-path="url(#c)">
+    <rect width="7" height="14" fill="#006847"/><rect x="7" width="7" height="14" fill="#fff"/><rect x="14" width="7" height="14" fill="#CE1126"/>
+    <ellipse cx="10.5" cy="6.6" rx="1.7" ry="1.5" fill="#8C6B3F"/><path d="M8.5 7.6 A2.2 2.2 0 0 0 12.5 7.6" fill="none" stroke="#3E8E41" stroke-width="0.7"/>
+  </g>
+  <rect x="0.3" y="0.3" width="20.4" height="13.4" rx="2" fill="none" stroke="#8b949e" stroke-opacity=".55" stroke-width="0.6"/>
+</svg>
