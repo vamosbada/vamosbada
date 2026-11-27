@@ -11,7 +11,7 @@
 - Looking for a bigger arena — I want to see where my ceiling really is.
 - "Alguien me dijo que cuando hablas español, te ves más feliz." 😊
 
-## 🛠️ Tech Stacks
+## 🛠️ Tech Stack
 
 <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=Python&logoColor=white"></a>
 <a href="https://pytorch.org/"><img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=PyTorch&logoColor=white"></a>
