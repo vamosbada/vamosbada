@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="banner.gif" width="100%" />
+  <img src="banner.svg" alt="Bada Shin — Software Engineer · Trilingual" width="100%" />
 </div>
 
 ## 👋 About Me
