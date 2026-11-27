@@ -1,0 +1,42 @@
+name: Update contribution heartbeat
+
+on:
+  workflow_dispatch:          # Actions 탭에서 수동 실행용
+  schedule:
+    - cron: "17 15 * * *"     # 매일 15:17 UTC = 한국 시간 00:17
+
+permissions:
+  contents: write             # heartbeat.svg 커밋에 필요한 유일한 권한
+
+concurrency:
+  group: heartbeat
+  cancel-in-progress: false
+
+jobs:
+  heartbeat:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      # 태그 대신 커밋 SHA로 고정(v0.2): 남의 액션이 나중에 바뀌어도 이 레포에서는 같은 코드만 돈다
+      - uses: jihoo12/github-readme-svg@2d83ce7ad5012924e1bae69cd197ebeba93d075c
+        with:
+          style: contrib-heartbeat
+          user: vamosbada
+          palette: ice
+          out: heartbeat.svg
+
+      # 생성기 기본값은 "@vamosbada"와 설명 문구가 살짝 겹쳐서, 설명 문구를 오른쪽으로 민다
+      - name: Nudge subtitle
+        run: sed -i 's|<text x="170" y="38" class="sub">|<text x="188" y="38" class="sub">|' heartbeat.svg
+
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add heartbeat.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: update contribution heartbeat"
+            git push
+          fi
