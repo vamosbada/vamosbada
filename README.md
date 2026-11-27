@@ -29,10 +29,6 @@
 <a href="https://www.docker.com/"><img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=Docker&logoColor=white"></a>
 <a href="https://sentry.io/"><img src="https://img.shields.io/badge/Sentry-362D59?style=for-the-badge&logo=sentry&logoColor=white"></a>
 
-## 📈 Activity
-
-<img src="heartbeat.svg" alt="vamosbada contribution heartbeat — one beat per week" width="100%" />
-
 ## 📫 Contact
 
 <a href="mailto:1127bada@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=Gmail&logoColor=white"></a>
