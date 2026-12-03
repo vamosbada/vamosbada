@@ -22,7 +22,9 @@
 
 ## ✍️ Engineering Write-ups
 
-- [My Tests Passed Because I Wrote the Answers](https://medium.com/@vamosbada/my-tests-passed-because-i-wrote-the-answers-3211aae04970) — postmortem of Grimsup's first production incident (published in Python in Plain English)
+| Post | When | About |
+|------|------|-------|
+| [**My Tests Passed Because I Wrote the Answers**](https://medium.com/@vamosbada/my-tests-passed-because-i-wrote-the-answers-3211aae04970) | 2026.12 | Postmortem of Grimsup's first production incident (published in Python in Plain English) |
 
 ## 🛠️ Tech Stack
 
