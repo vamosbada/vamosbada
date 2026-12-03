@@ -4,8 +4,7 @@
 
 ## 👋 About Me
 
-**안녕하세요 <img src="flags/kr.svg" alt="KR" height="14" />, Hello <img src="flags/us.svg" alt="US" height="14" />, Hola <img src="flags/mx.svg" alt="MX" height="14" />**
-*Thinking in Korean, coding in English, living in Spanish.*
+**안녕하세요 <img src="flags/kr.svg" alt="KR" height="14" />, Hello <img src="flags/us.svg" alt="US" height="14" />, Hola <img src="flags/mx.svg" alt="MX" height="14" />** — *Thinking in Korean, coding in English, living in Spanish.*
 
 - Everyone's digging for AI gold; I'd rather keep the mine from caving in. ⛏️
 - Looking for a bigger arena — I want to see where my ceiling really is.
