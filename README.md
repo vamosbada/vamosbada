@@ -20,6 +20,10 @@
 | [**patron**](https://github.com/vamosbada/patron) | 2025.07~12 | Chart pattern similarity search — ResNet18 + Triplet Loss + FAISS over ~50k patterns, served via FastAPI 📈 |
 | [**Zerothon**](https://github.com/vamosbada/TIL/tree/main/Projects/Zerothon-2025) | 2025.03 | AI-assisted team dashboard for a campus hackathon — led a team of five, built in four days · 2nd Place / Excellence Award 🥈 |
 
+## ✍️ Engineering Write-ups
+
+- [My Tests Passed Because I Wrote the Answers](https://medium.com/@vamosbada/my-tests-passed-because-i-wrote-the-answers-3211aae04970) — postmortem of Grimsup's first incident (published in Python in Plain English)
+
 ## 🛠️ Tech Stack
 
 <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=Python&logoColor=white"></a>
@@ -33,3 +37,4 @@
 
 <a href="mailto:1127bada@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=Gmail&logoColor=white"></a>
 <a href="https://www.linkedin.com/in/vamosbada"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2MtMS4xNDQgMC0yLjA2My0uOTI2LTIuMDYzLTIuMDY1IDAtMS4xMzguOTItMi4wNjMgMi4wNjMtMi4wNjMgMS4xNCAwIDIuMDY0LjkyNSAyLjA2NCAyLjA2MyAwIDEuMTM5LS45MjUgMi4wNjUtMi4wNjQgMi4wNjV6bTEuNzgyIDEzLjAxOUgzLjU1NVY5aDMuNTY0djExLjQ1MnpNMjIuMjI1IDBIMS43NzFDLjc5MiAwIDAgLjc3NCAwIDEuNzI5djIwLjU0MkMwIDIzLjIyNy43OTIgMjQgMS43NzEgMjRoMjAuNDUxQzIzLjIgMjQgMjQgMjMuMjI3IDI0IDIyLjI3MVYxLjcyOUMyNCAuNzc0IDIzLjIgMCAyMi4yMjIgMGguMDAzeiIvPjwvc3ZnPg=="></a>
+<a href="https://medium.com/@vamosbada"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=Medium&logoColor=white"></a>
